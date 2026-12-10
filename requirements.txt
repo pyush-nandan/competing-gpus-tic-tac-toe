@@ -1,0 +1,5 @@
+# Install the CUDA-enabled PyTorch wheel selected for your system at:
+# https://pytorch.org/get-started/locally/
+torch
+Pillow
+imageio-ffmpeg

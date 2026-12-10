@@ -1,0 +1,39 @@
+Evidence note: prior recorded CUDA run supplied with the project (not generated in current environment).
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+Turn 1 cuda:0 square 5
+. . .
+. X .
+. . .
+Turn 2 cuda:0 square 1
+O . .
+. X .
+. . .
+Turn 3 cuda:0 square 3
+O . X
+. X .
+. . .
+Turn 4 cuda:0 square 7
+O . X
+. X .
+O . .
+Turn 5 cuda:0 square 4
+O . X
+X X .
+O . .
+Turn 6 cuda:0 square 6
+O . X
+X X O
+O . .
+Turn 7 cuda:0 square 9
+O . X
+X X O
+O . X
+Turn 8 cuda:0 square 2
+O O X
+X X O
+O . X
+Turn 9 cuda:0 square 8
+O O X
+X X O
+O X X
+Draw
