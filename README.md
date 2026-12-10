@@ -4,10 +4,6 @@ Two small computer players compete at tic-tac-toe. On each turn, each player eva
 
 This project demonstrates batched GPU work and CPU/GPU coordination. Tic-tac-toe is too small to show a speed advantage; kernel launch and synchronization overhead can outweigh the calculations. The goal is to make the GPU work visible, not to claim faster gameplay.
 
-## Source acknowledgment
-
-This repository adapts code and project material, used with the original author's permission, from [sspanwar126-eng/cuda-tic-tac-toe-match](https://github.com/sspanwar126-eng/cuda-tic-tac-toe-match). See [CREDITS.md](CREDITS.md) for attribution and adaptation notes. The adapted project includes a command-line runner, setup documentation, and a correction to the candidate-block scoring logic.
-
 ## How the GPU work is organized
 
 For each turn, `Player.choose` builds nine candidate board states, one per square. CUDA tensor operations check each candidate against the eight winning lines, mask occupied squares, and score immediate wins, blocks, and a fixed square preference. The referee on the CPU owns the official board and applies only the selected legal move. Both players use the device selected with `--device`.
