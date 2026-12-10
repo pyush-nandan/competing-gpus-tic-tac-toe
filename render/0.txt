@@ -1,0 +1,1 @@
+Two CUDA players compete at tic tac toe. X prefers the center and O prefers corners. Three marks in a line win. A full board without a line is a draw.

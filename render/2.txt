@@ -1,0 +1,1 @@
+Each GPU player evaluates nine candidate boards together. In candidate row i, it places a mark in square i. It checks all eight winning lines. A second batch tries the opponent's mark to detect threats. A win earns one hundred points, a block ten, and the positional bonus at most three. Occupied squares are masked. Arg max returns the first highest scoring legal square.

@@ -1,0 +1,1 @@
+The displayed board came from the recorded moves. This heuristic recognizes immediate wins and blocks but does not search for forks. Minimax would look ahead through later turns. For a board this small the purpose of CUDA is to demonstrate device coordination.

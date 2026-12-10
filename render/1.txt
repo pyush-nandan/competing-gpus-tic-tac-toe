@@ -1,0 +1,1 @@
+The host sends the current nine cells to the active player. On two GPUs, X uses device zero and O uses device one. This recorded match uses two competitors sharing one RTX forty sixty laptop GPU. Only the referee changes the board, so the players cannot overwrite each other's moves.
