@@ -75,4 +75,3 @@ O X X
 
 
 
-Source attribution: see [CREDITS.md](CREDITS.md).
